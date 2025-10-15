@@ -1,0 +1,38 @@
+# Go workspace
+go.work
+go.work.sum
+
+# -------------------------------
+# 编辑器与系统文件
+# -------------------------------
+# VSCode
+.vscode/
+# Goland / IntelliJ IDEA
+.idea/
+# MacOS / Windows
+.DS_Store
+Thumbs.db
+
+# -------------------------------
+# 日志与调试文件
+# -------------------------------
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# -------------------------------
+# 环境配置与凭证（非常重要）
+# -------------------------------
+.env
+.env.*
+*.key
+*.pem
+*.crt
+config.yaml
+conf/config.yaml
+*.secret.yaml
+
+# 构建产物
+dns

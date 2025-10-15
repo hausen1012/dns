@@ -1,0 +1,16 @@
+default_provider: "cloudflare"
+default_ttl: 600
+
+providers:
+  cloudflare:
+    auth:
+      api_token: "xxx"
+    domains:
+      - "example.com"
+
+  tencent:
+    auth:
+      secret_id: "xxx"
+      secret_key: "xxx"
+    domains:
+      - "example.org"
